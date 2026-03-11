@@ -14,6 +14,10 @@ const transactionRouter = require("./routes/transaction.routes")
 /**
  * - Routes used
  */
+
+app.get("/",(req,res)=>{
+    res.send("Welcome to the Banking API") ;
+})
 app.use("/api/auth",authRouter)
 app.use("/api/accounts",accountRouter)
 app.use("/api/transactions", transactionRouter)
